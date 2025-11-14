@@ -41,9 +41,9 @@ $$
 ## ✅ Valid Examples
 
 The following strings **belong to** language L：
-- `"aabbcccc"` ✓ ($2_a + 2_b = 4_c$)
-- `"abc"` ✓ ($1_a + 1_b = 2_c$)
-- `"ccab"` ✓ ($1_a + 1_b = 2_c$)
+- `"aabbcccc"` ✓ ($2a + 2b = 4c$)
+- `"abc"` ✓ ($1a + 1b = 2c$)
+- `"ccab"` ✓ ($1a + 1b = 2c$)
 
 ## ❌ Invalid Examples
 
