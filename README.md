@@ -48,9 +48,9 @@ The following strings **belong to** language L：
 ## ❌ Invalid Examples
 
 The following strings **do not belong to** the language L：
-- `"cccab"` ✗ ($1_a + 1_b \neq 3_c$)
-- `"aab"` ✗ ($2_a + 1_b \neq 0_c$)
-- `"bbcc"` ✗ ($0_a + 2_b \neq 2_c$)
+- `"cccab"` ✗ ($1a + 1b \neq 3c$)
+- `"aab"` ✗ ($2a + 1b \neq 0c$)
+- `"bbcc"` ✗ ($0a + 2b \neq 2c$)
 
 ## 🎯 Target
 
